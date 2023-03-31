@@ -41,8 +41,7 @@
 ### 4. Запускаем бота: `python3 /opt/etc/bot.py`
 * Заходим в свой телеграм-бот, если необходимо нажимаем `/start`
 * `Установка и удаление` -> `Установка & переустановка` -> `Fork by NetworK`:
-> ![](https://content.invisioncic.com/r270260/monthly_2023_03/17A1B486-989B-4192-B50A-D91E2FD7DC96.thumb.jpeg.7bb084a294eb83909c08794a4beb02a9.jpeg)
-![](https://content.invisioncic.com/r270260/monthly_2023_03/A8A4F45F-81C3-4E0F-908E-629660F786CB.thumb.jpeg.b6ca7d8c5daa5475caf5dd110f6455a7.jpeg)
+> ![](https://content.invisioncic.com/r270260/monthly_2023_03/17A1B486-989B-4192-B50A-D91E2FD7DC96.thumb.jpeg.7bb084a294eb83909c08794a4beb02a9.jpeg)![](https://content.invisioncic.com/r270260/monthly_2023_03/A8A4F45F-81C3-4E0F-908E-629660F786CB.thumb.jpeg.b6ca7d8c5daa5475caf5dd110f6455a7.jpeg)
 
 * В программе Putty можете наблюдать внутренние команды, а в телеграм-боте ход установки. 
 
