@@ -41,7 +41,8 @@
 ### 4. Запускаем бота: `python3 /opt/etc/bot.py`
 * Заходим в свой телеграм-бот, если необходимо нажимаем `/start`
 * `Установка и удаление` -> `Установка & переустановка` -> `Fork by NetworK`:
-> ![](https://content.invisioncic.com/r270260/monthly_2023_03/17A1B486-989B-4192-B50A-D91E2FD7DC96.jpeg.b04f169e025320a36ba48f06b1cbd940.jpeg)
+> ![](https://content.invisioncic.com/r270260/monthly_2023_03/17A1B486-989B-4192-B50A-D91E2FD7DC96.thumb.jpeg.7bb084a294eb83909c08794a4beb02a9.jpeg)
+![](https://content.invisioncic.com/r270260/monthly_2023_03/A8A4F45F-81C3-4E0F-908E-629660F786CB.thumb.jpeg.b6ca7d8c5daa5475caf5dd110f6455a7.jpeg)
 
 * В программе Putty можете наблюдать внутренние команды, а в телеграм-боте ход установки. 
 
@@ -53,4 +54,6 @@
 * Добавить ключ для ShadowSocks -> `Ключи и мосты` - > `Вставить ключ в сообщение` -> `Отправить`
 * Так же добавьте сайты для обхода в меню бота -> `Списки обхода` -> `tor` -> `Добавить список`, аналогично и для других сервисов
 * В меню бота -> `Сервис` -> `DNS Oveкride` -> `Вкл DNS Override`, после чего ваш роутер перезагрузится.
+
+![](https://content.invisioncic.com/r270260/monthly_2023_03/DA2B4FA4-A29F-4EC0-B418-C5EA664D8C0A.jpeg.2a678cc48837f74719f76d4c1bcfdac9.jpeg)
 
