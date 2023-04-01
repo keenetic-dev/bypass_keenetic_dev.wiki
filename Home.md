@@ -1,6 +1,6 @@
 Welcome to the bypass_keenetic wiki!
 
-# Версия бота: 2.1.7 от 31.03.2023
+# Версия бота: 2.1.8 от 01.04.2023
 * [Установка Entware и подготовка](https://github.com/ziwork/bypass_keenetic/wiki/Install-Entware-and-Preparation)
 * [Установка бота и скриптов](https://github.com/ziwork/bypass_keenetic/wiki/Install-bot-and-scripts)
 * [Обновление бота и скриптов](https://github.com/ziwork/bypass_keenetic/wiki/Update-bot-and-scripts)
