@@ -2,6 +2,11 @@
 1. Заходим по ssh на роутер (через putty, powershell, etc). PowerShell `ssh -p 222 root@192.168.1.1 `
 2. Вводим пароль от entawre, и дальше копируем команды, что ниже:
 * `opkg update && opkg upgrade`
+> * Если у вас после обновления пакетов появляются ошибки в консоле, то выполняем следующие команды:
+> * `opkg --autoremove remove bind-dig`
+> * `opkg install bind-dig`
+> * `opkg --autoremove remove curl`
+> * `opkg install curl`
 * `opkg install curl python3 python3-pip mc bind-dig cron dnsmasq-full ipset iptables obfs4 tor tor-geoip shadowsocks-libev-ss-redir shadowsocks-libev-config v2ray trojan`
 * `pip install pathlib`
 * `mv /opt/etc/bot.py /opt/etc/bot_old.py`
@@ -25,8 +30,7 @@
 * `for bot in ${bot_pid}; do kill "${bot}"; done`
 * `python3 /opt/etc/bot.py`
 * Открыть бота в телеграм -> `/update` 
-
-> * (**в данный момент сообщения об обновлении не выводятся, всё обновится автоматически**)
+> ![](https://content.invisioncic.com/r270260/monthly_2023_04/dns_bot_update.thumb.png.2e2ad067b7324d5b5be93e396bba53f7.png)
 > * **Бот перезагрузится сам, нужно просто немного подождать, секунд 30.**
 > * **Для корректной работы, возможно потребуется перезагрузить роутер**, в меню бота `Сервис` -> `Перезагрузить роутер`
 > * **ВАЖНО: Ключи, мосты, списки сайтов НЕ ПЕРЕЗАПИСЫВАЮТСЯ, в папке `/opt/root/backup-data` будут лежать файлы которые были заменены**
