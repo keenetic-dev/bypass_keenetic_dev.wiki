@@ -23,7 +23,7 @@
 * Заходим в "Сетевые правила" --> "Интернет-фильтр" и добавляем серверы DNS-over-TLS и DNS-over-HTTPS. У TLS адрес сервера 8.8.8.8:853, доменное имя TLS dns.google. У HTTPS сервер dns https://dns.google/dns-query. Должно получиться как на картинке:
 > ![](https://habrastorage.org/r/w1560/getpro/habr/upload_files/98c/c15/6db/98cc156dbaa4ac0c01f4a24e751d828e.png)
 
-* **UPD 02.01.2022**: я рекомендую добавить все dns-over-http и *-tls, указанные в [этой ](https://help.keenetic.com/hc/ru/articles/360007687159-DNS-over-TLS-and-DNS-over-HTTPS-proxy-servers-for-DNS-requests-encryption)статье
+<!-- * **UPD 02.01.2022**: я рекомендую добавить все dns-over-http и *-tls, указанные в [этой ](https://help.keenetic.com/hc/ru/articles/360007687159-DNS-over-TLS-and-DNS-over-HTTPS-proxy-servers-for-DNS-requests-encryption)статье -->
 
 * Скачиваем [Putty ](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)(на данный момент актуально putty-64bit-0.76-installer.msi) и запускаем её. Простенькие настроечки (если что их можно сохранить кнопкой Save):
 > ![](https://habrastorage.org/r/w1560/getpro/habr/upload_files/ba0/906/165/ba0906165d4ec16c894e8b8b2f6583e0.png)
